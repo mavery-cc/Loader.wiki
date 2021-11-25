@@ -1,4 +1,4 @@
-# macOS / Linux installation
+# Linux / macOS installation
 - Run Terminal
 - Enter <code>sudo nano /etc/hosts<code>
 - Enter your password and press enter
