@@ -9,3 +9,13 @@
 - Press Y for yes, to save
 - Press Enter on your keyboard, to exit
 - Restart your game, Enjoy!
+
+# Windows manual installation
+- Open notepad as admin
+- Go to File, Open
+- Click on the file destination up, and paste <code>C:\Windows\System32\Drivers\etc</code>
+- Make it so you can see all files (bottom right corner)
+- Open the file named hosts
+- Add a line at the bottom <code>185.229.236.109 s.optifine.net</code>
+- Save the file
+- Restart Minecraft and enjoy!
