@@ -1,0 +1,11 @@
+# macOS / Linux installation
+- Run Terminal
+- Enter <code>sudo nano /etc/hosts<code>
+- Enter your password and press enter
+- Now you see the hostfile in the terminal, navigate to the last line (with your keys / cursor)
+- add <code>185.229.236.109 s.optifine.net</code> at the bottom of the file
+- Press Ctrl+X (⌃+X)
+- it should say Y = yes and N = no at the bottom
+- Press Y for yes, to save
+- Press Enter on your keyboard, to exit
+- Restart your game, Enjoy!
